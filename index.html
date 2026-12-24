@@ -176,7 +176,7 @@ renderPortrait(feelings);`;
   const offCanvas = document.createElement('canvas');
   const offCtx = offCanvas.getContext('2d');
 
-  // Auto-load photo.jpg from the same folder
+  // Auto-load exact WhatsApp image uploaded in repo
   function initImage() {
     const img = new Image();
     img.crossOrigin = "anonymous";
@@ -198,7 +198,7 @@ renderPortrait(feelings);`;
       fallback.onload = () => { loadedImg = fallback; startAnimation(); };
       fallback.src = temp.toDataURL();
     };
-    img.src = 'photo.jpg';
+    img.src = 'IMG-20261208-WA0158.jpg';
   }
 
   photoInput.addEventListener('change', (e) => {
